@@ -107,6 +107,12 @@ Postman and Open Collection request collections.
 - [Audiomack Data Artist Stats API](https://apis.io/collections/audiomack/open-audiomack-stats-api/)
 - [Audiomack Data Artist User API](https://apis.io/collections/audiomack/open-audiomack-user-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Audiomack API Rules](https://apis.io/rules/audiomack/audiomack-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -130,18 +136,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.3** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 50.5 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 13.2 |
 | Developer ergonomics | 50.0 |
 | Access clarity | 13.2 |
 
-**Agent readiness 18.5** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,6 +170,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
