@@ -136,18 +136,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.3** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 13.2 |
+| Access clarity | 40.4 |
 
-**Agent readiness 20.2** — agent-aware
+**Agent readiness 19.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,8 +172,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/audiomack/](https://apis.io/providers/audiomack/).
 
